@@ -1,0 +1,19 @@
+.app {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 20px;
+}
+.app-header {
+    font-size: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.app-header h3 {
+    color: #6acc66;
+}
